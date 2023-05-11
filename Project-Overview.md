@@ -23,7 +23,7 @@ It should also be mentioned that Bluetooth functionality is utilised on each wea
 Temperature, air quality, humidity, and air pressure from the four stations (uploaded to the IoT database) should be displayed with little latency on the web dashboard.
 
 **2. Accurate Sensor Readings:**
-The two stations should provide approximately the same results when in the same environment and provide different results when in differing environments.
+The two stations should provide approximately the same results when in the same environment and provide different results when in differing environments. These readings should also make logical sense (e.g., a temperature of about 25°C would be expected if indoors).
 
 **3. Weather Station Bluetooth Connectivity:**
 Stations should be able to automatically connect and disconnect with the base node depending on their position (i.e., in range or out of range of the base node) and power state.
