@@ -2,9 +2,13 @@
 
 
 # System Overview:
-## Project System Overview
+## Top Level System Overview
 ![](https://github.com/Arthur006/4011-WeatherStation/blob/main/wiki-resources/TopLevelSystemOverview.png)
+The above block diagram illustrates the various components and sub-systems included in the project.
 
+## Top Level Software Overview
+![](https://github.com/Arthur006/4011-WeatherStation/blob/main/wiki-resources/TopLevelSoftwareOverview.png)
+For the project, three different pieces of software were created. These were the python PC program, base node code and weather station sensing unit code.
 
 ## System Integration
 **Air Quality Monitoring Sensing Units (Thingy52):**
