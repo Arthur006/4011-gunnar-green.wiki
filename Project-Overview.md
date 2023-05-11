@@ -3,6 +3,9 @@
 
 # System Overview:
 ## Project System Overview
+![](https://github.com/Arthur006/4011-WeatherStation/blob/main/wiki-resources/TopLevelSystemOverview.png)
+
+
 ## System Integration
 **Air Quality Monitoring Sensing Units (Thingy52):**
 * **Temperature** from the HTS221 (built-in)
