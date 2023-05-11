@@ -4,11 +4,11 @@
 # System Overview:
 ## Project System Overview
 ## System Integration
-**Air Quality Monitoring Sensing Units:**
-* **Temperature** from the HTS221
-* **Air Pressure** from the LPS22HB
-* **Humidity** from the HTS221
-* **Air Quality** (CO2 and TVOC) from the CCS811
+**Air Quality Monitoring Sensing Units (Thingy52):**
+* **Temperature** from the HTS221 (built-in)
+* **Air Pressure** from the LPS22HB (built-in)
+* **Humidity** from the HTS221 (built-in)
+* **Air Quality** (CO2 and TVOC) from the CCS811 (built-in)
 
 There are two air quality monitoring sensors in total.
 
