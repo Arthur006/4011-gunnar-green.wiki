@@ -1,7 +1,7 @@
 # General Project Overview
 ## Project Description:
 The project chosen was "B.1 Outdoor Air quality and Weather station network" using IoT blockchain.
-For this task, two Thingy52s were used as weather stations which would measure the air quality and various other readings to be eventually shown on a web dashboard. Data on the web dashboard would be retrieved from an IoT blockchain. Furthermore, this data would be uploaded from a python program connected over serial to a base node (an nRF52840 Dongle) which would receive the weather station readings over Bluetooth.
+For this task, two Thingy52s were used as weather stations which would measure the air quality and various other readings to be eventually shown on a web dashboard. Data on the web dashboard would be retrieved from an IoT blockchain. Furthermore, this data would be uploaded from a python program connected over serial to a base node (nRF52840 Dongle) which would receive the weather station readings over Bluetooth.
 
 # System Overview:
 ## Top Level System Overview
