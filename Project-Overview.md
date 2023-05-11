@@ -17,6 +17,9 @@ It should also be mentioned that Bluetooth functionality is utilised on each wea
 ## Wireless Network Communication
 
 # Web Dashboard
+The web dashboard is used to display the 2 sets of weather station readings in real time.
+
+_Will be updated with details when complete_
 
 # KPIs
 **1. Web Dashboard Output:**
