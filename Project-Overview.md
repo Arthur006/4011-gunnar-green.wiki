@@ -24,3 +24,12 @@ Temperature, air quality, humidity, and air pressure from the four stations (upl
 
 **2. Accurate Sensor Readings:**
 The two stations should provide approximately the same results when in the same environment and provide different results when in differing environments.
+
+**3. Weather Station Bluetooth Connectivity:**
+Stations should be able to automatically connect and disconnect with the base node depending on their position (i.e., in range or out of range of the base node) and power state.
+
+**4. IoT Blockchain Functionality:**
+Sensor readings collected on the base node should be able to be sent to the IoT database for the web dashboard to read.
+
+**5. Functional with 2 or Less Weather Stations:**
+The whole system should be able to function with any number of weather stations within 0 to 2.
