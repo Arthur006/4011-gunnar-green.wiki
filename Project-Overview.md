@@ -33,6 +33,8 @@ The base node communicates the readings to a python script running on the PC.
 
 The python script then commits these readings to a IoT Blockchain through a Web3 API.
 
+![Communication Protocol Diagram](https://github.com/Arthur006/4011-gunnar-green/blob/main/wiki-resources/Protocol.png)
+
 # Web Dashboard
 The web dashboard is used to display the 2 sets of weather station readings in real time.
 
@@ -49,7 +51,7 @@ The two stations should provide approximately the same results when in the same 
 Stations should be able to automatically connect and disconnect with the base node depending on their position (i.e., in range or out of range of the base node) and power state.
 
 **4. IoT Blockchain Functionality:**
-Sensor readings collected on the base node should be able to be sent to the IoT database for the web dashboard to read.
+Sensor readings collected on the base node should be able to be sent to the IoT blockchain for the web dashboard to read.
 
 **5. Functional with 2 or Less Weather Stations:**
 The whole system should be able to function with any number of weather stations within 0 to 2.
