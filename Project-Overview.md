@@ -15,7 +15,14 @@ There are two air quality monitoring sensors in total.
 It should also be mentioned that Bluetooth functionality is utilised on each weather station to send readings to the base node (nRF52840 Dongle).
 
 ## Wireless Network Communication
+The wireless network is described by the following diagram:
+![Wireless Network Diagram](https://github.com/Arthur006/4011-WeatherStation/blob/main/wiki-resources/WirelessNetworkDiagram.drawio.png)
 
+Evidently the weather stations are utilizing BLE connections to the base node. 
+
+The base node communicates the readings to a python script running on the PC.
+
+The python script then commits these readings to a IoT Blockchain through a Web3 API.
 
 # Web Dashboard
 The web dashboard is used to display the 2 sets of weather station readings in real time.
