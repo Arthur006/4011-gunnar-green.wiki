@@ -19,3 +19,8 @@ It should also be mentioned that Bluetooth functionality is utilised on each wea
 # Web Dashboard
 
 # KPIs
+**1. Web Dashboard Output:**
+Temperature, air quality, humidity, and air pressure from the four stations (uploaded to the IoT database) should be displayed with little latency on the web dashboard.
+
+**2. Accurate Sensor Readings:**
+The two stations should provide approximately the same results when in the same environment and provide different results when in differing environments.
