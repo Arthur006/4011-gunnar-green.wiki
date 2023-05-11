@@ -38,6 +38,9 @@ The python script then commits these readings to a IoT Blockchain through a Web3
 # Web Dashboard
 The web dashboard is used to display the 2 sets of weather station readings in real time.
 
+# IoT Blockchain
+The blockchain is used to store sensor data.
+
 _Will be updated with details when complete_
 
 # KPIs
