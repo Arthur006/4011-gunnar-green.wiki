@@ -19,7 +19,7 @@ For the project, three different pieces of software were created. These were the
 * **Humidity** from the HTS221 (built-in)
 * **Air Quality** (CO2 and TVOC) from the CCS811 (built-in)
 
-There are two air quality monitoring sensors in total.
+There are two air quality monitoring sensing units in total. The only required data is an air quality reading from the weather stations but additional readings were chosen to be collected as well.
 
 It should also be mentioned that Bluetooth functionality is utilised on each weather station to send readings to the base node (nRF52840 Dongle).
 
