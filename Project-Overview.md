@@ -5,7 +5,7 @@ For this task, two Thingy52s were used as weather stations which would measure t
 
 # System Overview:
 ## Top Level System Overview
-![](https://github.com/Arthur006/4011-gunnar-green/blob/main/wiki-resources/TopLevelSystemOverview.png)
+![](https://github.com/Arthur006/4011-gunnar-green/blob/main/wiki-resources/TopLevelSystemOverview2.png)
 The above block diagram illustrates the various components and sub-systems included in the project.
 
 ## Top Level Software Overview
