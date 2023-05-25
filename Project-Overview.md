@@ -47,7 +47,7 @@ _Will be updated with details when complete_
 
 # KPIs
 **1. Web Dashboard Output:**
-Temperature, air quality, humidity, and air pressure from the four stations (uploaded to the IoT database) should be displayed with little latency on the web dashboard.
+Temperature, air quality, humidity, and air pressure from the two stations should be displayed with little latency on the web dashboard and uploaded to the IoT blockchain.
 
 **2. Accurate Sensor Readings:**
 The two stations should provide approximately the same results when in the same environment and provide different results when in differing environments. These readings should also make logical sense (e.g., a temperature of about 25°C would be expected if indoors).
@@ -56,7 +56,7 @@ The two stations should provide approximately the same results when in the same 
 Stations should be able to automatically connect and disconnect with the base node depending on their position (i.e., in range or out of range of the base node) and power state.
 
 **4. IoT Blockchain Functionality:**
-Sensor readings collected on the base node should be able to be sent to the IoT blockchain for the web dashboard to read.
+Sensor readings collected on the base node should be able to be sent to the IoT blockchain.
 
 **5. Functional with 2 or Less Weather Stations:**
 The whole system should be able to function with any number of weather stations within 0 to 2.
