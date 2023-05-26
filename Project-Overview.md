@@ -40,11 +40,6 @@ The python script then commits these readings to a IoT Blockchain through a Web3
 The web dashboard is used to display the 2 sets of weather station readings in real time with little latency.
 An example screenshot is displayed above.
 
-# IoT Blockchain
-The blockchain is used to store sensor data.
-
-_Will be updated with details when complete_
-
 # KPIs
 **1. Web Dashboard Output:**
 Temperature, air quality, humidity, and air pressure from the two stations should be displayed with little latency on the web dashboard and uploaded to the IoT blockchain.
