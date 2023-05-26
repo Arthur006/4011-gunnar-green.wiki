@@ -7,4 +7,4 @@
 * 1 Micro USB to USB Cable (from Base Node to PC)
 * Web Browser with Web Dashboard Open
 
-_Add photo of setup_
+![](https://github.com/Arthur006/4011-gunnar-green/blob/main/wiki-resources/setup.jpg)
