@@ -8,4 +8,12 @@
 
 24/05/23 - Project demonstration poster finished
 
+24/05/23 - Base node can handle multiple connections
+
+24/05/23 - Python can use Web3 API to push data to locally running blockchain
+
+25/5/23 - Weather station BLE data transmission working
+
+25/5/23 - Base node BLE data receive working
+
 25/05/23 - Wiki updated with major changes for project demonstration
